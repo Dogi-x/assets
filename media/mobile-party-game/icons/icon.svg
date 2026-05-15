@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="-AD) 'D,H'D">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="42" x2="430" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffce45" />
+      <stop offset="0.48" stop-color="#7b4dff" />
+      <stop offset="1" stop-color="#22e6a8" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#120d2d" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="#120d2d" />
+  <circle cx="416" cy="94" r="82" fill="#ffce45" opacity="0.36" />
+  <circle cx="76" cy="404" r="96" fill="#22e6a8" opacity="0.22" />
+  <g filter="url(#shadow)">
+    <rect x="124" y="66" width="264" height="380" rx="48" fill="url(#bg)" />
+    <rect x="150" y="104" width="212" height="282" rx="32" fill="#fff9ff" opacity="0.16" />
+    <circle cx="256" cy="410" r="16" fill="#fff9ff" opacity="0.86" />
+  </g>
+  <text x="256" y="292" text-anchor="middle" font-size="150" font-family="Arial, sans-serif"><²</text>
+</svg>

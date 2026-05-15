@@ -1,0 +1,19 @@
+{
+  "name": "حفلة الجوال",
+  "short_name": "حفلة",
+  "description": "لعبة حفلات محلية للجوال مع تحديات قصيرة ونظام نقاط.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#120d2d",
+  "theme_color": "#6c3cff",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
